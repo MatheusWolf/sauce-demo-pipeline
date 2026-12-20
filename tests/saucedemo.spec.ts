@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const PASSWORD = 'secret_sauce';
 
-test.describe('SauceDemo', () => {
+test.describe('SauceDemo testes', () => {
 
   // 1. Login com sucesso (standard_user)
   test('01 - Login com standard_user deve redirecionar para o inventário', async ({ page }) => {
